@@ -30,6 +30,7 @@ A collection of my C++ solutions to Codeforces problems as I progress through co
 | 2241A | [2241A](https://codeforces.com/problemset/problem/2241/A) |
 | 2260A | [2260A](https://codeforces.com/problemset/problem/2260/A) |
 | 2266A | [2266A](https://codeforces.com/problemset/problem/2266/A) |
+| 69A | [69A](https://codeforces.com/problemset/problem/69/A) |
 
 ## Language
 
