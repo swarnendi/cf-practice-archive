@@ -31,6 +31,7 @@ A collection of my C++ solutions to Codeforces problems as I progress through co
 | 2260A | [2260A](https://codeforces.com/problemset/problem/2260/A) |
 | 2266A | [2266A](https://codeforces.com/problemset/problem/2266/A) |
 | 69A | [69A](https://codeforces.com/problemset/problem/69/A) |
+| 1363A | [1363A](https://codeforces.com/problemset/problem/1363/A) |
 
 ## Language
 
